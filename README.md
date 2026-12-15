@@ -1,6 +1,4 @@
-# ai-experiment-case-study
-
-# GLaDOS: The Build So Far
+# Emergent Personality Traits in AI Agentic Systems Phase I: The Build So Far
 
 **Michael Goldsmith | Technical case study | December 2026**
 
